@@ -12,13 +12,13 @@
 
 ## Sommaire
 
-1. [Fonctionnement et limites de l'IA générative](introduction.php)
-2. [Prompts](prompts.php)
-3. [CV](cv.php)
-4. [Lettre de motivation](lettre-motivation.php)
-5. [Préparation d'entretien](entretien.php)
-6. [Candidature spontanée](candidature-spontanee.php)
-7. [Automatiser la détection d'offres](automatiser.php)
+1. [Fonctionnement et limites de l'IA générative](introduction.md)
+2. [Prompts](prompts.md)
+3. [CV](cv.md)
+4. [Lettre de motivation](lettre-motivation.md)
+5. [Préparation d'entretien](entretien.md)
+6. [Candidature spontanée](candidature-spontanee.md)
+7. [Automatiser la détection d'offres](automatiser.md)
 
 ---
 
