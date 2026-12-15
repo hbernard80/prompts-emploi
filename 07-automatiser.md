@@ -2,6 +2,12 @@
 
 ![images/prompts-emploi-logo.png](images/prompts-emploi-logo.png)
 
+L'IA générative que vous utilisez peut vous aider à trouver des offres à partir de sources différentes des jobboards habituels (sites d'entreprises, articles de presse etc.). Vous pouvez automatiser la recherche de ces offres en indiquant vos critères et en déterminant une fréquence d'exécution. L'IA va se charger de programmer une tâche planifiée.
+
+Vous pouvez également lui suggérer des sources, par exemple le suivi de la page recrutement d'une entreprise pour être informé des nouvelles offres.
+
+Dans le modèle de prompt suivant, ajustez la fréquence et/ou l'heure à vos besoins : quotidienne, tous les deux jours, certains jours uniquement ("le lundi et le jeudi" par exemple), hebdomadaire en précisant le jour ("chaque lundi" par exemple).
+
 > ⚠️ Les tâches de planification peuvent requérir obligatoirement un abonnement payant selon les IA génératives.
 
 ```text
@@ -31,4 +37,10 @@ Signale les sites inaccessibles.
 Ne postule à rien et ne contacte personne.
 ```
 
-Ajustez la fréquence et/ou l'heure à vos besoins : quotidienne, tous les deux jours, certains jours uniquement ("le lundi et le jeudi" par exemple), hebdomadaire en précisant le jour ("chaque lundi" par exemple).
+L'IA va nommer la tâche planifiée, et vous pouvez la modifier (ajout/suppression de sources, modifications des critères, changement de la fréquence) à tout moment avec ce prompt :
+
+```text
+Apporte ces modifications à la tâche planifiée [libellé]. 
+
+[INDIQUER LA/LES MODIFICATION(S) SOUHAITEE(S)]
+```
