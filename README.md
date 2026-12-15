@@ -12,13 +12,13 @@
 
 ## Sommaire
 
-1. [Fonctionnement et limites de l'IA générative](introduction.md)
-2. [Prompts](prompts.md)
-3. [CV](cv.md)
-4. [Lettre de motivation](lettre-motivation.md)
-5. [Préparation d'entretien](entretien.md)
-6. [Candidature spontanée](candidature-spontanee.md)
-7. [Automatiser la détection d'offres](automatiser.md)
+1. [Fonctionnement et limites de l'IA générative](01-introduction.md)
+2. [Prompts](02-prompts.md)
+3. [CV](03-cv.md)
+4. [Lettre de motivation](04-lettre-motivation.md)
+5. [Préparation d'entretien](05-entretien.md)
+6. [Candidature spontanée](06-candidature-spontanee.md)
+7. [Automatiser la détection d'offres](07-automatiser.md)
 
 ---
 
