@@ -5,7 +5,7 @@
 > ⚠️ Les tâches de planification peuvent requérir obligatoirement un abonnement payant selon les IA génératives.
 
 ```text
-Chaque matin*, recherche sur le web les nouvelles offres correspondant à mes critères.
+Chaque matin, recherche sur le web les nouvelles offres correspondant à mes critères.
 
 Critères
 - Postes : [développeur PHP/Symfony senior, lead développeur PHP]
