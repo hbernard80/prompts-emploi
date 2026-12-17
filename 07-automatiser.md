@@ -44,3 +44,11 @@ Apporte ces modifications à la tâche planifiée [libellé].
 
 [INDIQUER LA/LES MODIFICATION(S) SOUHAITEE(S)]
 ```
+
+## Claude
+
+Si vous utilisez _Claude_, indiquez la commande `schedule/` au début de votre prompt de planification :
+
+```text
+schedule/ Chaque matin, recherche sur le web... 
+```
