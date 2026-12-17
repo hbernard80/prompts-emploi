@@ -47,8 +47,10 @@ Apporte ces modifications à la tâche planifiée [libellé].
 
 ## Claude
 
-Si vous utilisez _Claude_, indiquez la commande `schedule/` au début de votre prompt de planification :
+Si vous utilisez _Claude_, indiquez la commande `/schedule` au début de votre prompt de planification :
 
 ```text
-schedule/ Chaque matin, recherche sur le web... 
+/schedule Chaque matin, recherche sur le web... 
 ```
+
+Vous pourrez ensuite modifier la tâche via l'interface (jours/heures, fréquence).
